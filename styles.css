@@ -879,8 +879,63 @@ html[data-theme="night"] .footer-brand-logo {
 }
 
 @media (max-width: 767.98px) {
+  .agency-navbar {
+    padding: 0.65rem 0;
+  }
+
+  .navbar-brand {
+    font-size: 1.15rem;
+  }
+
+  .nav-brand-logo {
+    height: 24px;
+  }
+
+  .navbar-collapse {
+    padding-top: 0.75rem;
+  }
+
+  .agency-navbar .nav-link {
+    padding: 0.55rem 0.75rem !important;
+  }
+
+  .hero-section {
+    padding: 2.5rem 0 2.25rem;
+  }
+
+  .hero-brand-logo {
+    height: 68px;
+  }
+
+  .agency-badge {
+    font-size: 0.58rem;
+    letter-spacing: 0.1em;
+    padding: 0.3rem 0.75rem;
+  }
+
+  .hero-title {
+    font-size: 2.25rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .section-block {
+    padding: 3rem 0;
+  }
+
+  .editorial-title {
+    font-size: 2.35rem;
+  }
+
   .about-carousel-wrapper {
-    padding: 2rem 1.25rem 3.5rem;
+    padding: 1.75rem 1.15rem 3.75rem;
+    border-radius: 18px;
+  }
+
+  .about-avatar-ring {
+    width: 168px;
   }
 
   .carousel-arrow {
@@ -891,10 +946,63 @@ html[data-theme="night"] .footer-brand-logo {
 
   .arrow-left { left: calc(50% - 48px); }
   .arrow-right { right: calc(50% - 48px); }
+
+  .works_group_head {
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .works_group_head h3 {
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+  }
+
+  .wide-video-card,
+  .tpav-card,
+  .doc-card,
+  .exp-card,
+  .contact-form-card {
+    padding: 1rem;
+    border-radius: 14px;
+  }
+
+  .contact-email a {
+    font-size: 1.35rem;
+    word-break: break-word;
+  }
 }
 
 @media (max-width: 575.98px) {
+  .arch-card {
+    border-top-left-radius: 90px;
+    border-top-right-radius: 90px;
+    padding: 7px 7px 12px;
+  }
+
+  .arch-frame {
+    border-top-left-radius: 82px;
+    border-top-right-radius: 82px;
+  }
+
+  .arch-meta h2 {
+    font-size: 0.85rem;
+  }
+
+  .arch-meta small {
+    font-size: 0.6rem;
+  }
+
+  .btn-filter {
+    font-size: 0.58rem;
+    padding: 0.36rem 0.72rem;
+  }
+
   .ai-masonry-grid {
     column-count: 1;
+  }
+
+  .exp-photo {
+    width: 120px;
+    margin: 0 auto 0.9rem;
   }
 }
