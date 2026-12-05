@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="earth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>starship — Creative Agency Portfolio</title>
+
+  <!-- Bootstrap 4.6 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+  <!-- Editorial Fonts (Bricolage Grotesque, Instrument Serif, JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-spy="scroll" data-target="#mainNavbar" data-offset="90">
+
+  <!-- Subtle Film Grain Overlay (Neonnuri Editorial Style) -->
+  <svg class="grain_overlay" aria-hidden="true">
+    <filter id="grain_filter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"></feTurbulence>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.04 0"></feColorMatrix>
+    </filter>
+    <rect width="100%" height="100%" filter="url(#grain_filter)"></rect>
+  </svg>
+
+  <!-- ======================== NAVBAR ======================== -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg sticky-top agency-navbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <img src="assets/img/starship-logo.svg" alt="Logo starship" class="nav-brand-logo mr-2">
+        <span>starship<span class="brand-dot">.</span></span>
+      </a>
+
+      <div class="d-flex align-items-center order-lg-3 ml-auto ml-lg-3">
+        <span class="header-meta d-none d-xl-inline-block mr-3">CREATIVE COLLECTIVE — 2026</span>
+        <button type="button" class="theme_toggle mr-2 mr-lg-0" id="themeToggleBtn" aria-label="Ganti tema Pastel Earth / Espresso Night" aria-pressed="false">
+          <span class="theme_toggle_track" aria-hidden="true"><i></i></span>
+          <span class="theme_toggle_label" id="themeToggleLabel">EARTH</span>
+        </button>
+        <button class="navbar-toggler ml-2" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">ABOUT US</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tugas-video">VIDEO WORKS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tugas-ai">AI VISUALS</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">EXPERIENCE</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">CONTACT</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ======================== HERO (4 ARCH CARDS) ======================== -->
+  <header id="home" class="hero-section">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container position-relative">
+      <div class="text-center mb-5 pb-1">
+        <div class="hero-logo-wrap mx-auto mb-3">
+          <img src="assets/img/starship-logo.svg" alt="Logo starship — Empat Maskot Bintang Bergandengan" class="hero-brand-logo">
+        </div>
+        <span class="agency-badge">SMALL CREW, BIG ORBIT &bull; BOUTIQUE CREATIVE AGENCY</span>
+        <h1 class="hero-title mt-3">
+          starship <em>Creative Agency.</em>
+        </h1>
+        <p class="hero-subtitle mx-auto">
+          Kolektif kreatif beranggotakan empat kreator inti &mdash; menghadirkan solusi Web Development, Video Production, dan AI Visual Direction dari hulu ke hilir.
+        </p>
+      </div>
+
+      <!-- 4 Arch Photo Cards -->
+      <div class="row justify-content-center hero-arch-grid">
+        <div class="col-6 col-md-3 mb-4">
+          <div class="arch-card active" data-member-index="0" role="button" tabindex="0" aria-label="Pilih Dhannisa Carolina">
+            <div class="arch-frame">
+              <img src="assets/img/members/dhannisa.jpg" alt="Foto Dhannisa Carolina" class="img-fluid">
+            </div>
+            <div class="arch-meta">
+              <span class="arch-index">01</span>
+              <h2 class="h6 mb-0">Dhannisa Carolina</h2>
+              <small>Front-End &amp; UI Engineer</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 mb-4">
+          <div class="arch-card" data-member-index="1" role="button" tabindex="0" aria-label="Pilih Hafidz Sidiq">
+            <div class="arch-frame">
+              <img src="assets/img/members/siddiq.jpg" alt="Foto Hafidz Sidiq" class="img-fluid">
+            </div>
+            <div class="arch-meta">
+              <span class="arch-index">02</span>
+              <h2 class="h6 mb-0">Hafidz Sidiq</h2>
+              <small>Web &amp; System Developer</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 mb-4">
+          <div class="arch-card" data-member-index="2" role="button" tabindex="0" aria-label="Pilih Angkasa Amaanullah">
+            <div class="arch-frame">
+              <img src="assets/img/members/angkasa.jpg" alt="Foto Angkasa Amaanullah" class="img-fluid">
+            </div>
+            <div class="arch-meta">
+              <span class="arch-index">03</span>
+              <h2 class="h6 mb-0">Angkasa Amaanullah</h2>
+              <small>Motion &amp; Production Lead</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 mb-4">
+          <div class="arch-card" data-member-index="3" role="button" tabindex="0" aria-label="Pilih Alif Satrio">
+            <div class="arch-frame">
+              <img src="assets/img/members/alip.jpg" alt="Foto Alif Satrio" class="img-fluid">
+            </div>
+            <div class="arch-meta">
+              <span class="arch-index">04</span>
+              <h2 class="h6 mb-0">Alif Satrio</h2>
+              <small>Creative &amp; Visual Director</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================== ABOUT US & SKILLS ======================== -->
+  <section id="about" class="section-block about-section">
+    <div class="container position-relative">
+      <div class="about-carousel-wrapper">
+        <button type="button" class="carousel-arrow arrow-left" id="prevMemberBtn" aria-label="Anggota sebelumnya">
+          &#10094;
+        </button>
+
+        <div class="row align-items-center">
+          <!-- Left: Get to know us / About Me -->
+          <div class="col-lg-4 mb-4 mb-lg-0 pr-lg-4">
+            <span class="section-eyebrow">01 / THE CREW OF FOUR</span>
+            <h2 class="editorial-heading-sm mb-2">About <em>Us</em></h2>
+            <div class="member-role-pill mb-3" id="aboutMemberBadge">Front-End &amp; UI Engineer</div>
+            <h3 class="h4 font-weight-bold mb-2" id="aboutMemberName">Dhannisa Carolina</h3>
+            <p class="desc-text mb-2" id="aboutMemberBio">
+              Merancang arsitektur antarmuka HTML5, sistem warna Pastel Earth, serta pengalaman interaktif JavaScript yang hangat dan responsif untuk klien kami.
+            </p>
+            <p class="mono-meta mb-0" id="aboutAgencyNote">
+              STARSHIP CREATIVE AGENCY &bull; SMALL CREW, BIG ORBIT
+            </p>
+          </div>
+
+          <!-- Center: Member Portrait / Avatar -->
+          <div class="col-lg-4 text-center mb-4 mb-lg-0">
+            <div class="about-avatar-ring mx-auto">
+              <img id="aboutMemberPhoto" src="assets/img/members/dhannisa.jpg" alt="Foto Anggota" class="about-avatar-img">
+            </div>
+            <div class="member-dots mt-3" id="memberDots">
+              <button type="button" class="dot-btn active" data-member-index="0" aria-label="Dhannisa Carolina"></button>
+              <button type="button" class="dot-btn" data-member-index="1" aria-label="Hafidz Sidiq"></button>
+              <button type="button" class="dot-btn" data-member-index="2" aria-label="Angkasa Amaanullah"></button>
+              <button type="button" class="dot-btn" data-member-index="3" aria-label="Alif Satrio"></button>
+            </div>
+          </div>
+
+          <!-- Right: Skill And APP use -->
+          <div class="col-lg-4 pl-lg-4">
+            <span class="section-eyebrow">KOMPETENSI &amp; TOOLS</span>
+            <h2 class="editorial-heading-sm mb-2">Skill And <em>APP use</em></h2>
+            <p class="desc-text mb-3" id="aboutMemberSkills">
+              UI/UX Wireframing, Desain Komunikasi Visual, Color Grading, dan AI Visual Prompting untuk kebutuhan produksi media kreatif.
+            </p>
+            <!-- 4 App Boxes matching Wireframe Page 1 -->
+            <div class="row no-gutters app-box-grid" id="aboutAppGrid">
+              <div class="col-3 pr-2">
+                <div class="app-box" title="HTML5 / CSS3 / JS"><span>WEB</span></div>
+              </div>
+              <div class="col-3 pr-2">
+                <div class="app-box" title="Bootstrap 4.6"><span>BS4</span></div>
+              </div>
+              <div class="col-3 pr-2">
+                <div class="app-box" title="Adobe Premiere Pro"><span>Pr</span></div>
+              </div>
+              <div class="col-3">
+                <div class="app-box" title="Artificial Intelligence"><span>AI</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="carousel-arrow arrow-right" id="nextMemberBtn" aria-label="Anggota berikutnya">
+          &#10095;
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== VIDEO WORKS ======================== -->
+  <section id="tugas-video" class="section-block">
+    <div class="container">
+      <div class="works-head d-flex flex-column flex-md-row align-items-md-end justify-content-between mb-5">
+        <div>
+          <span class="section-eyebrow">02 / MOTION &amp; AUDIO-VIDEO PRODUCTION</span>
+          <h2 class="editorial-title mb-0">Video <em>Works</em></h2>
+        </div>
+        <p class="works-intro mb-0 mt-3 mt-md-0">
+          Produksi audio-video pilihan kami &mdash; mulai dari color grading, teknik cutting sinematik, pergerakan kamera gimbal, hingga produksi video podcast.
+        </p>
+      </div>
+
+      <!-- 1. COLOR GRADING (1 Full-width Video Frame) -->
+      <div class="tpav-subsection mb-5 pb-3">
+        <div class="works_group_head">
+          <span>01</span>
+          <h3>COLOR GRADING</h3>
+        </div>
+        <div class="wide-video-card">
+          <div class="row align-items-center">
+            <div class="col-lg-8 mb-3 mb-lg-0">
+              <div class="video-frame-wrap">
+                <video class="w-100" controls preload="metadata" poster="assets/img/tpav/poster-color-grading.jpg">
+                  <source src="assets/video/color-grading-angkasa.mp4" type="video/mp4">
+                  Browser Anda tidak mendukung pemutar video HTML5.
+                </video>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <span class="category-chip mb-2">VIDEO COLOR GRADING</span>
+              <h4 class="h5 font-weight-bold mb-2">Color Correction &amp; Grading (Training Footage)</h4>
+              <p class="small desc-text mb-2">
+                <strong>Konsep:</strong> Penyesuaian tone hangat-natural pada footage potret dengan perbandingan sebelum &amp; sesudah grading.
+              </p>
+              <p class="small desc-text mb-3">
+                <strong>Teknik:</strong> Color Correction, Exposure, Contrast, White Balance, Saturation &amp; Nested Sequence Wipe di Adobe Premiere Pro.
+              </p>
+              <button type="button" class="btn btn-pill-accent btn-sm tpav-detail-btn" data-tpav-id="cg-3">
+                DETAIL &amp; TIMELINE PREMIERE PRO
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. CUTTING / 9 TEKNIK CUTTING (1 Full-width Video Frame) -->
+      <div class="tpav-subsection mb-5 pb-3">
+        <div class="works_group_head">
+          <span>02</span>
+          <h3>CUTTING &mdash; 9 TEKNIK CUTTING</h3>
+        </div>
+        <div class="wide-video-card">
+          <div class="row align-items-center">
+            <div class="col-lg-8 mb-3 mb-lg-0">
+              <div class="video-frame-wrap">
+                <video class="w-100" controls preload="metadata" poster="assets/img/tpav/poster-cutting.jpg">
+                  <source src="assets/video/cutting-9-teknik.mp4" type="video/mp4">
+                  Browser Anda tidak mendukung pemutar video HTML5.
+                </video>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <span class="category-chip mb-2">9 TEKNIK CUTTING</span>
+              <h4 class="h5 font-weight-bold mb-2">Eksplorasi 9 Teknik Cutting Sinematik</h4>
+              <p class="small desc-text mb-2">
+                <strong>Konsep:</strong> Alur narasi visual dinamis yang memadukan perpindahan adegan secara presisi sesuai ritme musik dan aksi.
+              </p>
+              <p class="small desc-text mb-3">
+                <strong>Teknik:</strong> Jump Cut, Match Cut, Cut on Action, L-Cut, J-Cut, Cross Cut, Cutaway, Montage, dan Smash Cut di Adobe Premiere Pro.
+              </p>
+              <button type="button" class="btn btn-pill-accent btn-sm tpav-detail-btn" data-tpav-id="cutting">
+                DETAIL &amp; TIMELINE PREMIERE PRO
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. GYMBAL / GIMBAL MOVEMENT (1 Full-width Video Frame) -->
+      <div class="tpav-subsection mb-5 pb-3">
+        <div class="works_group_head">
+          <span>03</span>
+          <h3>GYMBAL &mdash; 10 GERAKAN GIMBAL</h3>
+        </div>
+        <div class="wide-video-card">
+          <div class="row align-items-center">
+            <div class="col-lg-8 mb-3 mb-lg-0">
+              <div class="video-frame-wrap">
+                <video class="w-100" controls preload="metadata" poster="assets/img/tpav/poster-gimbal.jpg">
+                  <source src="assets/video/gimbal-10-gerakan.mp4" type="video/mp4">
+                  Browser Anda tidak mendukung pemutar video HTML5.
+                </video>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <span class="category-chip mb-2">GIMBAL MOVEMENT</span>
+              <h4 class="h5 font-weight-bold mb-2">10 Gerakan Kamera Stabilizer Sinematik</h4>
+              <p class="small desc-text mb-2">
+                <strong>Konsep:</strong> Perekaman pergerakan kamera yang halus, stabil, dan selaras dengan subjek menggunakan gimbal stabilizer.
+              </p>
+              <p class="small desc-text mb-3">
+                <strong>Teknik:</strong> Pan, Tilt, Track/Follow, Dolly In/Out, Truck, Orbit/360, Reveal Shot, Low Mode, Inception Roll, dan Crane/Jib.
+              </p>
+              <button type="button" class="btn btn-pill-accent btn-sm tpav-detail-btn" data-tpav-id="gimbal">
+                DETAIL &amp; TIMELINE PREMIERE PRO
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. VIDEO PODCAST -->
+      <div class="tpav-subsection">
+        <div class="works_group_head">
+          <span>04</span>
+          <h3>VIDEO PODCAST</h3>
+        </div>
+        <div class="wide-video-card">
+          <div class="row align-items-center mb-4">
+            <div class="col-lg-8 mb-3 mb-lg-0">
+              <div class="video-frame-wrap">
+                <video class="w-100" controls preload="metadata" poster="assets/img/tpav/podcast-thumbnail.jpg">
+                  <source src="assets/video/video-podcast.mp4" type="video/mp4">
+                  Browser Anda tidak mendukung pemutar video HTML5.
+                </video>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <span class="category-chip mb-2">PRODUKSI PODCAST</span>
+              <h4 class="h5 font-weight-bold mb-2">OBSES: Obrolan Kreatif Gen-Z</h4>
+              <p class="small desc-text mb-2">
+                <strong>Konsep:</strong> Bincang santai multi-kamera membahas keseharian kreator muda, dinamika industri kreatif, dan storytelling visual.
+              </p>
+              <p class="small desc-text mb-0">
+                <strong>Teknik:</strong> Penempatan mic condenser berjarak optimal, sinkronisasi audio-video, lighting studio, dan editing multi-cam.
+              </p>
+            </div>
+          </div>
+
+          <!-- Podcast Thumbnail -->
+          <div class="row justify-content-center">
+            <div class="col-md-8">
+              <div class="doc-card">
+                <img src="assets/img/tpav/podcast-thumbnail.jpg" alt="Desain Thumbnail YouTube Podcast OBSES" class="img-fluid rounded mb-2">
+                <div class="d-flex justify-content-between align-items-center">
+                  <strong class="small">Desain Thumbnail YouTube</strong>
+                  <span class="category-chip">1280 &times; 720 PX</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== AI VISUALS (35 KARYA) ======================== -->
+  <section id="tugas-ai" class="section-block ai-section">
+    <div class="container">
+      <div class="works-head d-flex flex-column flex-md-row align-items-md-end justify-content-between mb-4">
+        <div>
+          <span class="section-eyebrow">03 / AI VISUAL DIRECTION &mdash; 35 KARYA</span>
+          <h2 class="editorial-title mb-0">AI <em>Visuals</em></h2>
+        </div>
+        <p class="works-intro mb-0 mt-3 mt-md-0">
+          Eksplorasi visual berbasis Artificial Intelligence dari empat kreator kami: Cover Novel, Konsep Otomotif, Poster Iklan Komersial, dan Ilustrasi Fauna.
+        </p>
+      </div>
+
+      <!-- Creator Filter Pills -->
+      <div class="d-flex flex-wrap align-items-center mb-5" id="aiCreatorFilter" role="group" aria-label="Filter Kreator Karya AI">
+        <button type="button" class="btn btn-filter active mr-2 mb-2" data-creator="all">SEMUA (35)</button>
+        <button type="button" class="btn btn-filter mr-2 mb-2" data-creator="Dhannisa Carolina">DHANNISA (10)</button>
+        <button type="button" class="btn btn-filter mr-2 mb-2" data-creator="Hafidz Sidiq">HAFIDZ SIDIQ (12)</button>
+        <button type="button" class="btn btn-filter mr-2 mb-2" data-creator="Angkasa Amaanullah">ANGKASA AMAANULLAH (11)</button>
+        <button type="button" class="btn btn-filter mr-2 mb-2" data-creator="Alif Satrio">ALIF SATRIO (2)</button>
+      </div>
+
+      <!-- 1. BOOK COVER CONCEPT -->
+      <div class="ai-subsection mb-5 pb-3">
+        <div class="works_group_head">
+          <span>01</span>
+          <h3>BOOK COVER CONCEPT &mdash; 8 KARYA</h3>
+        </div>
+        <div class="row" id="aiNovelGrid"></div>
+      </div>
+
+      <!-- 2. AUTOMOTIVE CONCEPT -->
+      <div class="ai-subsection mb-5 pb-3">
+        <div class="works_group_head">
+          <span>02</span>
+          <h3>AUTOMOTIVE CONCEPT &mdash; 9 KARYA</h3>
+        </div>
+        <div id="aiMobilGrid"></div>
+      </div>
+
+      <!-- 3. ADVERTISING POSTER -->
+      <div class="ai-subsection mb-5 pb-3">
+        <div class="works_group_head">
+          <span>03</span>
+          <h3>ADVERTISING POSTER &mdash; 9 KARYA</h3>
+        </div>
+        <div class="row" id="aiPosterGrid"></div>
+      </div>
+
+      <!-- 4. FAUNA ARTWORK -->
+      <div class="ai-subsection">
+        <div class="works_group_head">
+          <span>04</span>
+          <h3>FAUNA ARTWORK &mdash; 9 KARYA</h3>
+        </div>
+        <div id="aiAnimalGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== EXPERIENCE (2x2 GRID) ======================== -->
+  <section id="experience" class="section-block">
+    <div class="container">
+      <div class="works-head d-flex flex-column flex-md-row align-items-md-end justify-content-between mb-5">
+        <div>
+          <span class="section-eyebrow">04 / OUR CRAFT &amp; ROLES</span>
+          <h2 class="editorial-title mb-0">Experi<em>ence</em></h2>
+        </div>
+        <p class="works-intro mb-0 mt-3 mt-md-0">
+          Peran, spesialisasi, dan kontribusi masing-masing kreator inti di balik setiap karya starship Creative Agency.
+        </p>
+      </div>
+
+      <!-- 2x2 Grid -->
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <div class="exp-card d-flex flex-column flex-sm-row align-items-sm-center">
+            <img src="assets/img/members/siddiq.jpg" alt="Foto Hafidz Sidiq" class="exp-photo mr-sm-4 mb-3 mb-sm-0">
+            <div>
+              <div class="d-flex align-items-center flex-wrap mb-1">
+                <h3 class="h5 font-weight-bold mb-0 mr-2">Hafidz Sidiq</h3>
+                <span class="category-chip">WEB &amp; SYSTEM DEVELOPER</span>
+              </div>
+              <p class="small desc-text mb-2">
+                Membangun sistem layout responsif berbasis HTML5, CSS3, dan Bootstrap 4.6 dengan performa cepat dan rapi.
+              </p>
+              <ul class="small desc-text pl-3 mb-0">
+                <li>Arsitektur grid responsif &amp; integrasi media</li>
+                <li>Color Grading &amp; 12 Karya AI Visual Direction</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 mb-4">
+          <div class="exp-card d-flex flex-column flex-sm-row align-items-sm-center">
+            <img src="assets/img/members/alip.jpg" alt="Foto Alif Satrio" class="exp-photo mr-sm-4 mb-3 mb-sm-0">
+            <div>
+              <div class="d-flex align-items-center flex-wrap mb-1">
+                <h3 class="h5 font-weight-bold mb-0 mr-2">Alif Satrio</h3>
+                <span class="category-chip">CREATIVE &amp; VISUAL DIRECTOR</span>
+              </div>
+              <p class="small desc-text mb-2">
+                Merancang arah desain editorial, komposisi layout, serta identitas visual yang hangat dan berkarakter.
+              </p>
+              <ul class="small desc-text pl-3 mb-0">
+                <li>Art direction, wireframe &amp; visual storytelling</li>
+                <li>9 Teknik Cutting &amp; Concept Cover Novel AI</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 mb-4 mb-md-0">
+          <div class="exp-card d-flex flex-column flex-sm-row align-items-sm-center">
+            <img src="assets/img/members/dhannisa.jpg" alt="Foto Dhannisa Carolina" class="exp-photo mr-sm-4 mb-3 mb-sm-0">
+            <div>
+              <div class="d-flex align-items-center flex-wrap mb-1">
+                <h3 class="h5 font-weight-bold mb-0 mr-2">Dhannisa Carolina</h3>
+                <span class="category-chip">FRONT-END &amp; UI ENGINEER</span>
+              </div>
+              <p class="small desc-text mb-2">
+                Mengembangkan kode antarmuka HTML, CSS, dan JavaScript interaktif dengan pemisahan struktur yang bersih.
+              </p>
+              <ul class="small desc-text pl-3 mb-0">
+                <li>Sistem tema Pastel Earth, modal &amp; filter dinamis</li>
+                <li>10 Karya AI Visual (Cover, Otomotif, Poster, Fauna)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="exp-card d-flex flex-column flex-sm-row align-items-sm-center">
+            <img src="assets/img/members/angkasa.jpg" alt="Foto Angkasa Amaanullah" class="exp-photo mr-sm-4 mb-3 mb-sm-0">
+            <div>
+              <div class="d-flex align-items-center flex-wrap mb-1">
+                <h3 class="h5 font-weight-bold mb-0 mr-2">Angkasa Amaanullah</h3>
+                <span class="category-chip">MOTION &amp; PRODUCTION LEAD</span>
+              </div>
+              <p class="small desc-text mb-2">
+                Memimpin produksi audio-video mulai dari pengambilan gambar gimbal, penyuntingan, hingga color grading.
+              </p>
+              <ul class="small desc-text pl-3 mb-0">
+                <li>Produksi Gimbal, Podcast &amp; Color Grading Premiere Pro</li>
+                <li>11 Karya AI Visual Direction</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CONTACT ======================== -->
+  <section id="contact" class="section-block contact-section">
+    <div class="container">
+      <div class="text-center mb-4">
+        <span class="section-eyebrow">05 / KOLABORASI BERSAMA KAMI</span>
+        <h2 class="editorial-title mb-2">Con<em>tact</em></h2>
+        <p class="mono-meta mb-2">HUBUNGI KAMI</p>
+        <p class="contact-email mb-3">
+          <a href="mailto:hello@starship.id" id="agencyEmailLink">hello@starship.id</a>
+        </p>
+        <div class="d-flex justify-content-center flex-wrap mb-2">
+          <a href="mailto:hello@starship.id" class="btn btn-pill-solid mr-2 mb-2">KIRIM EMAIL LANGSUNG</a>
+          <button type="button" class="btn btn-pill-accent mb-2" id="copyEmailBtn">SALIN ALAMAT EMAIL</button>
+        </div>
+        <div id="copyFeedback" class="mono-meta text-accent mt-1 d-none">EMAIL BERHASIL DISALIN KE CLIPBOARD.</div>
+      </div>
+
+      <!-- Interactive Project Inquiry Form -->
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <form id="contactForm" class="contact-form-card" novalidate>
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label for="contactName" class="mono-meta d-block mb-1">NAMA / BRAND</label>
+                <input type="text" id="contactName" class="form-control agency-input" placeholder="Contoh: Raka — Studio Kopi" required>
+              </div>
+              <div class="col-md-6 mb-3">
+                <label for="contactEmail" class="mono-meta d-block mb-1">EMAIL ANDA</label>
+                <input type="email" id="contactEmail" class="form-control agency-input" placeholder="nama@domain.com" required>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label for="contactService" class="mono-meta d-block mb-1">LAYANAN YANG DIBUTUHKAN</label>
+              <select id="contactService" class="form-control agency-input">
+                <option value="Web Development &amp; UI/UX">Web Development &amp; UI/UX</option>
+                <option value="Video Production &amp; Color Grading">Video Production &amp; Color Grading</option>
+                <option value="AI Visual Direction">AI Visual Direction</option>
+                <option value="Full Creative Agency Package">Full Creative Agency Package</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="contactMessage" class="mono-meta d-block mb-1">PESAN / BRIEF SINGKAT</label>
+              <textarea id="contactMessage" rows="3" class="form-control agency-input" placeholder="Ceritakan kebutuhan proyek Anda..." required></textarea>
+            </div>
+            <div class="d-flex flex-wrap align-items-center justify-content-between">
+              <button type="submit" class="btn btn-pill-solid">KIRIM PESAN</button>
+              <span class="mono-meta mt-2 mt-sm-0">RESPON CEPAT &lt; 24 JAM</span>
+            </div>
+            <div id="contactFormStatus" class="contact-status-box mt-3 d-none" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER (3 COLUMNS) ======================== -->
+  <footer class="agency-footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0">
+          <img src="assets/img/starship-logo.svg" alt="Logo starship" class="footer-brand-logo mb-2">
+          <p class="small desc-text mb-1">hello@starship.id</p>
+          <p class="small desc-text mb-0">
+            Kolektif kreatif independen beranggotakan empat kreator. Menerjemahkan ide kompleks menjadi identitas visual yang hangat, manusiawi, dan berdampak.
+          </p>
+        </div>
+
+        <div class="col-md-4 mb-4 mb-md-0">
+          <h4 class="mono-meta mb-3">THE CREW OF FOUR</h4>
+          <ul class="list-unstyled footer-list">
+            <li>Dhannisa Carolina &mdash; Front-End &amp; UI Engineer</li>
+            <li>Hafidz Sidiq &mdash; Web &amp; System Developer</li>
+            <li>Alif Satrio &mdash; Creative &amp; Visual Director</li>
+            <li>Angkasa Amaanullah &mdash; Motion &amp; Production Lead</li>
+          </ul>
+        </div>
+
+        <div class="col-md-4">
+          <h4 class="mono-meta mb-3">NAVIGASI</h4>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT US</a></li>
+            <li><a href="#tugas-video">VIDEO WORKS</a></li>
+            <li><a href="#tugas-ai">AI VISUALS</a></li>
+            <li><a href="#experience">EXPERIENCE</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-divider my-4">
+      <p class="text-center mono-meta mb-0">
+        &copy; 2026 STARSHIP CREATIVE AGENCY &bull; SMALL CREW, BIG ORBIT
+      </p>
+    </div>
+  </footer>
+
+  <!-- ======================== MODAL: DETAIL TPAV & TIMELINE ======================== -->
+  <div class="modal fade" id="tpavModal" tabindex="-1" aria-labelledby="tpavModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content agency-modal">
+        <div class="modal-header modal-hairline">
+          <h5 class="modal-title" id="tpavModalTitle">Detail Karya TPAV</h5>
+          <button type="button" class="close modal-close-btn" data-dismiss="modal" aria-label="Tutup">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <span class="category-chip mb-2" id="tpavModalCategory">TPAV</span>
+          <p class="desc-text mb-3" id="tpavModalDesc"></p>
+          <div class="row mb-3">
+            <div class="col-md-6 mb-2 mb-md-0">
+              <div class="modal-info-box h-100">
+                <strong class="d-block mono-meta mb-1">KONSEP PENGERJAAN</strong>
+                <p class="small desc-text mb-0" id="tpavModalConcept"></p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="modal-info-box h-100">
+                <strong class="d-block mono-meta mb-1">TEKNIK AUDIO-VIDEO</strong>
+                <p class="small desc-text mb-0" id="tpavModalTechnique"></p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <strong class="d-block mono-meta mb-2">DOKUMENTASI PROSES &mdash; TIMELINE ADOBE PREMIERE PRO</strong>
+            <img id="tpavModalTimeline" src="" alt="Screenshot Timeline Adobe Premiere Pro" class="img-fluid rounded border-hairline">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== MODAL: DETAIL KARYA AI ======================== -->
+  <div class="modal fade" id="aiModal" tabindex="-1" aria-labelledby="aiModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content agency-modal">
+        <div class="modal-header modal-hairline">
+          <h5 class="modal-title" id="aiModalTitle">Detail Karya AI</h5>
+          <button type="button" class="close modal-close-btn" data-dismiss="modal" aria-label="Tutup">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="row align-items-center">
+            <div class="col-md-6 mb-3 mb-md-0 text-center">
+              <img id="aiModalImg" src="" alt="Preview Karya AI" class="img-fluid rounded border-hairline">
+            </div>
+            <div class="col-md-6">
+              <span class="category-chip mb-2" id="aiModalCategory">KATEGORI AI</span>
+              <h4 class="h5 font-weight-bold mb-2" id="aiModalHeading"></h4>
+              <p class="small mb-3">
+                <span class="desc-text">Pembuat:</span>
+                <strong id="aiModalCreator"></strong>
+              </p>
+              <div class="modal-info-box">
+                <strong class="d-block mono-meta mb-1">DESKRIPSI / KONSEP VISUAL</strong>
+                <p class="small desc-text mb-0" id="aiModalDesc"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 4.6 JS Dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>

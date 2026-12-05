@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400">
+  <defs>
+    <linearGradient id="g-mobil-2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="400" fill="url(#g-mobil-2)"/>
+  <circle cx="510" cy="50" r="80" fill="#22d3ee" opacity="0.14"/>
+  
+        <path d="M160.39999999999998 196 L206.39999999999998 130.0 L344.4 130.0 L399.6 196 Z" fill="#0ea5e9" fill-opacity="0.35" stroke="#22d3ee" stroke-width="3"/>
+        <circle cx="215.60000000000002" cy="204" r="29" fill="#0f172a" stroke="#0ea5e9" stroke-width="4"/>
+        <circle cx="344.4" cy="204" r="29" fill="#0f172a" stroke="#0ea5e9" stroke-width="4"/>
+        
+  <rect x="18" y="318" width="524" height="66" rx="10" fill="#0f172a" fill-opacity="0.86" stroke="#0ea5e9" stroke-opacity="0.45"/>
+  <text x="32" y="346" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">AeroVeloce GT-X</text>
+  <text x="32" y="368" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">AI Mobil • Karya: Dhannisa Carolina</text>
+</svg>

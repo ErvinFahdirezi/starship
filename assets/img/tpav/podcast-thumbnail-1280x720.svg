@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="ptbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d1f"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#ptbg)"/>
+  <circle cx="1040" cy="180" r="240" fill="#6366f1" opacity="0.22"/>
+  <circle cx="220" cy="600" r="210" fill="#06b6d4" opacity="0.16"/>
+  <rect x="64" y="64" width="290" height="44" rx="22" fill="#38bdf8" fill-opacity="0.18" stroke="#38bdf8" stroke-width="2"/>
+  <text x="209" y="93" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#7dd3fc">STARSHIP PODCAST • EP.01</text>
+  <text x="64" y="230" font-family="system-ui, sans-serif" font-size="74" font-weight="800" fill="#ffffff">KREATIVITAS GEN-Z</text>
+  <text x="64" y="320" font-family="system-ui, sans-serif" font-size="74" font-weight="800" fill="url(#accent)">DI ERA DIGITAL &amp; AI</text>
+  <text x="64" y="395" font-family="system-ui, sans-serif" font-size="28" fill="#cbd5e1">Bincang Santai Produksi Visual, Audio, dan Masa Depan DKV</text>
+  <rect x="64" y="455" width="440" height="84" rx="16" fill="#1e293b" fill-opacity="0.85" stroke="#475569"/>
+  <text x="92" y="492" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">Bersama: Starship Agency (XII DKV)</text>
+  <text x="92" y="522" font-family="system-ui, sans-serif" font-size="17" fill="#94a3b8">Dhannisa • Siddiq • Angkasa • Alip</text>
+  <!-- Mic icon illustration on right -->
+  <rect x="920" y="185" width="220" height="330" rx="24" fill="#1e293b" fill-opacity="0.7" stroke="#818cf8" stroke-width="3"/>
+  <rect x="995" y="245" width="70" height="120" rx="35" fill="url(#accent)"/>
+  <path d="M970 330 C970 400, 1090 400, 1090 330" fill="none" stroke="#f8fafc" stroke-width="8" stroke-linecap="round"/>
+  <line x1="1030" y1="385" x2="1030" y2="435" stroke="#f8fafc" stroke-width="8"/>
+  <line x1="990" y1="435" x2="1070" y2="435" stroke="#f8fafc" stroke-width="8" stroke-linecap="round"/>
+  <text x="1030" y="485" text-anchor="middle" font-family="monospace" font-size="16" fill="#94a3b8">1280 x 720 PX</text>
+</svg>

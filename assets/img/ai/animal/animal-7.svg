@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" width="520" height="380">
+  <defs>
+    <linearGradient id="g-animal-7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="380" fill="url(#g-animal-7)"/>
+  <circle cx="470" cy="50" r="80" fill="#ec4899" opacity="0.14"/>
+  
+        <circle cx="260" cy="167" r="87" fill="#6366f1" fill-opacity="0.28" stroke="#ec4899" stroke-width="3"/>
+        <polygon points="203.45,119.15 238.25,66.95 255.65,106.1" fill="#ec4899" fill-opacity="0.7"/>
+        <polygon points="316.55,119.15 281.75,66.95 264.35,106.1" fill="#ec4899" fill-opacity="0.7"/>
+        <circle cx="232.16" cy="161" r="7" fill="#f8fafc"/>
+        <circle cx="287.84" cy="161" r="7" fill="#f8fafc"/>
+        
+  <rect x="18" y="298" width="484" height="66" rx="10" fill="#0f172a" fill-opacity="0.86" stroke="#6366f1" stroke-opacity="0.45"/>
+  <text x="32" y="326" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#f8fafc">Elang Jawa Futuristik</text>
+  <text x="32" y="348" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">AI Binatang • Karya: Angkasa</text>
+</svg>

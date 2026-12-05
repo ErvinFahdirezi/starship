@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#090d1f"/><stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.45"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <circle cx="400" cy="195" r="46" fill="#0f172a" fill-opacity="0.8" stroke="#f59e0b" stroke-width="3"/>
+  <polygon points="388,175 388,215 422,195" fill="#f8fafc"/>
+  <text x="400" y="290" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" font-weight="800" fill="#ffffff">COLOR GRADING #3</text>
+  <text x="400" y="324" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#cbd5e1">Moody Urban Noir • Angkasa</text>
+</svg>

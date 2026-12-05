@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <linearGradient id="bg-angkasa" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="ring-angkasa" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg-angkasa)"/>
+  <circle cx="320" cy="95" r="75" fill="#8b5cf6" opacity="0.18"/>
+  <circle cx="70" cy="400" r="95" fill="#f59e0b" opacity="0.14"/>
+  <!-- Stylized person silhouette -->
+  <circle cx="200" cy="195" r="64" fill="#1e293b" stroke="url(#ring-angkasa)" stroke-width="4"/>
+  <path d="M90 420 C90 325, 310 325, 310 420 L310 500 L90 500 Z" fill="#1e293b" stroke="url(#ring-angkasa)" stroke-width="4"/>
+  <text x="200" y="210" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">AK</text>
+  <rect x="44" y="422" width="312" height="52" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#8b5cf6" stroke-opacity="0.5"/>
+  <text x="200" y="446" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Angkasa</text>
+  <text x="200" y="465" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#cbd5e1">Divisi Perancangan</text>
+</svg>

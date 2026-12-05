@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" role="img" aria-label="Logo starship — Empat Maskot Bintang Bergandengan">
+  <!-- Four hand-holding star mascots (The Crew of Four) in Espresso Ink #2C2522 -->
+  <g fill="#2C2522" stroke="#2C2522" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Mascot 1 -->
+    <path d="M58 34 C61 24, 69 24, 72 34 L77 48 L92 48 C100 48, 102 58, 94 63 L82 71 L87 86 C89 94, 80 99, 73 94 L65 88 L57 94 C50 99, 41 94, 43 86 L48 71 L36 63 C28 58, 30 48, 38 48 L53 48 Z" stroke-width="5"/>
+    <!-- Mascot 2 -->
+    <path d="M134 32 C137 22, 145 22, 148 32 L153 46 L168 46 C176 46, 178 56, 170 61 L158 69 L163 84 C165 92, 156 97, 149 92 L141 86 L133 92 C126 97, 117 92, 119 84 L124 69 L112 61 C104 56, 106 46, 114 46 L129 46 Z" stroke-width="5"/>
+    <!-- Mascot 3 -->
+    <path d="M210 32 C213 22, 221 22, 224 32 L229 46 L244 46 C252 46, 254 56, 246 61 L234 69 L239 84 C241 92, 232 97, 225 92 L217 86 L209 92 C202 97, 193 92, 195 84 L200 69 L188 61 C180 56, 182 46, 190 46 L205 46 Z" stroke-width="5"/>
+    <!-- Mascot 4 -->
+    <path d="M286 34 C289 24, 297 24, 300 34 L305 48 L320 48 C328 48, 330 58, 322 63 L310 71 L315 86 C317 94, 308 99, 301 94 L293 88 L285 94 C278 99, 269 94, 271 86 L276 71 L264 63 C256 58, 258 48, 266 48 L281 48 Z" stroke-width="5"/>
+
+    <!-- Holding hands bridges -->
+    <path d="M92 60 Q103 66 114 58" fill="none" stroke-width="8"/>
+    <path d="M168 58 Q179 66 190 58" fill="none" stroke-width="8"/>
+    <path d="M244 58 Q255 66 266 60" fill="none" stroke-width="8"/>
+
+    <!-- Stepping legs -->
+    <path d="M54 91 Q46 105 40 107" fill="none" stroke-width="8"/>
+    <path d="M74 91 Q82 104 88 106" fill="none" stroke-width="8"/>
+    <path d="M130 89 Q122 103 116 105" fill="none" stroke-width="8"/>
+    <path d="M150 89 Q158 102 164 104" fill="none" stroke-width="8"/>
+    <path d="M206 89 Q198 103 192 105" fill="none" stroke-width="8"/>
+    <path d="M226 89 Q234 102 240 104" fill="none" stroke-width="8"/>
+    <path d="M282 91 Q274 105 268 107" fill="none" stroke-width="8"/>
+    <path d="M302 91 Q310 104 316 106" fill="none" stroke-width="8"/>
+  </g>
+
+  <!-- Mascot eyes (Oat Milk Cream #F7F3EE) -->
+  <g fill="#F7F3EE">
+    <ellipse cx="60" cy="57" rx="2.8" ry="5.5"/><ellipse cx="70" cy="57" rx="2.8" ry="5.5"/>
+    <ellipse cx="136" cy="55" rx="2.8" ry="5.5"/><ellipse cx="146" cy="55" rx="2.8" ry="5.5"/>
+    <ellipse cx="212" cy="55" rx="2.8" ry="5.5"/><ellipse cx="222" cy="55" rx="2.8" ry="5.5"/>
+    <ellipse cx="288" cy="57" rx="2.8" ry="5.5"/><ellipse cx="298" cy="57" rx="2.8" ry="5.5"/>
+  </g>
+
+  <!-- Rounded lowercase wordmark: starship -->
+  <text x="180" y="176" text-anchor="middle" font-family="'Bricolage Grotesque', 'Nunito', 'Quicksand', system-ui, sans-serif" font-size="72" font-weight="800" letter-spacing="-3" fill="#2C2522">starship</text>
+</svg>

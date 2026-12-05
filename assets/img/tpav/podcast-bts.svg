@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <rect width="800" height="450" rx="14" fill="#0f172a"/>
+  <rect x="40" y="40" width="720" height="370" rx="12" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <circle cx="260" cy="200" r="46" fill="#334155" stroke="#38bdf8" stroke-width="3"/>
+  <circle cx="540" cy="200" r="46" fill="#334155" stroke="#818cf8" stroke-width="3"/>
+  <rect x="340" y="250" width="120" height="16" rx="8" fill="#475569"/>
+  <rect x="392" y="190" width="16" height="60" rx="8" fill="#38bdf8"/>
+  <text x="400" y="105" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#f8fafc">DOKUMENTASI PRODUKSI PODCAST</text>
+  <text x="400" y="340" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#94a3b8">Setup Lighting 3-Point • Penempatan Mic Condenser • Multi-Angle Camera</text>
+  <text x="400" y="370" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#64748b">(Ganti file ini dengan foto proses syuting podcast kelompok)</text>
+</svg>
